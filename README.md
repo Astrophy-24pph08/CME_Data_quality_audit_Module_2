@@ -1,4 +1,4 @@
-# Perihelion_week_2
+# CME Data quality audit (Module 2)
 
 Catalog: M2M_CATALOG
 
@@ -15,8 +15,6 @@ Time @ Height 21.5 Rs: 2011-04-25T04:55:00Z
 Speed (km/s): 455 
 
 =================================================================
-
-# CME Data Quality Audit 
 
 ## 1. Data
 
@@ -104,7 +102,7 @@ The speed comparison also depends on correctly matching the same CME in both cat
 
 Another limitation is that the halo classification depends on the angular-width limits selected for this audit. Different classification rules may produce different results.
 
-## Conclusion
+## 6. Conclusion
 
 This audit examined 2011 CME data from DONKI and CDAW. Most DONKI events were classified as non-halo CMEs, and the missing percentages for the main numerical fields were low. The speed comparison showed differences between the two catalogues, which highlights the importance of understanding how CME measurements are obtained before comparing them.
 
